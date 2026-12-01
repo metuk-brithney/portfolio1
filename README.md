@@ -1,5 +1,8 @@
-# metuk-brithney's portfolio1
-A simple personal website that presents my skills and projects as a Software engineering student at YIBS-ISEST, Yaounde.
+# metuk-brithney's portfolio
+A simple personal website that presents my skills and projects as a Software engineering student at YIBS-ISEST, Yaounde
+
+![Version](https://img.shields.io/badge/version-1.0-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
 ## features 
 - homepage with a short introduction
 - about section
